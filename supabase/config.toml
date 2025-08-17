@@ -1,0 +1,7 @@
+project_id = "xvmfteuxtajkxlhktihg"
+
+[functions.send-analysis-notification]
+verify_jwt = false
+
+[functions.advanced-speech-analysis]
+verify_jwt = false
