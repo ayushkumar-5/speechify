@@ -1,6 +1,6 @@
 #  Speechify Pro
 
-**Speechify Pro** is an AI-powered SaaS application that analyzes **presentation speaking quality** and generates a detailed **PDF report** with insights on your performance.  
+**Speechify Pro** is an AI-powered application that analyzes **presentation speaking quality** and generates a detailed **PDF report** with insights on your performance.  
 🔗 **Live Demo**: [  View Site](https://speechify-pro.vercel.app/)
 
 <img width="1440" height="627" alt="image" src="https://github.com/user-attachments/assets/e48cc86f-04e2-4d0e-bd6f-f343542b2ed6" />
